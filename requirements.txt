@@ -1,0 +1,3 @@
+streamlit  # 로컬 개발 및 실행을 위해 필수
+openai     # LLM 및 Assistant API 호출을 위해 필수
+pypdf      # ChatPDF를 위해 PDF 파일을 읽는 데 필요
